@@ -6,6 +6,7 @@ outputs/
 # 批处理预览文件
 preview.bat
 preview-watch.py
+preview-open.py
 
 # 临时备份文件
 *.bak

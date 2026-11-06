@@ -8,7 +8,7 @@
   <span class="l1-ico">📺</span>
   <span class="l1-title">显示技术</span>
   <span class="l1-desc">TFT、AMOLED、背光、光学原理与选型</span>
-  <span class="l1-count">13 篇</span>
+  <span class="l1-count">14 篇</span>
   <span class="l1-go">查看 →</span>
 </a>
 
@@ -24,7 +24,7 @@
   <span class="l1-ico">🔌</span>
   <span class="l1-title">接口协议</span>
   <span class="l1-desc">MIPI / LVDS / RGB / I2C / SPI / UART</span>
-  <span class="l1-count">8 篇</span>
+  <span class="l1-count">9 篇</span>
   <span class="l1-go">查看 →</span>
 </a>
 
