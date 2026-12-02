@@ -347,4 +347,4 @@ CNC、水刀、激光精密切割让盖板形状能够精细匹配外壳轮廓�
 
     [**:material-archive-arrow-down: 知识库**](../../knowledge/tags.md){ .md-button .md-button--primary }
     [**:material-archive-arrow-down: 产品与解决方案**](https://www.chinasunyee.com){ .md-button }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

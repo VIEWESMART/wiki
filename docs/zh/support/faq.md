@@ -126,7 +126,7 @@ hide:
     - 高亮度定制 (1000 nits+)
     - 触摸盖板玻璃定制 (MOQ > 3000)
     - [了解更多定制信息](https://Chinasunyee.com/)
-    - [联系销售团队](mailto:info@chinasunyee.com)
+    - [联系销售团队](mailto:support@chinasunyee.com)
 
 </div>
 

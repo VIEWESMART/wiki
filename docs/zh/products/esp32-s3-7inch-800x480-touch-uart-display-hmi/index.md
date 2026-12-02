@@ -182,7 +182,7 @@ description: UEDX80480070E-WB-A 是一款 7 英寸 800x480 的 ESP32-S3 智能�
     ---
     提交 Bug 或功能需求。跟踪开发进度。
 
--   [**:material-email: 邮件支持**](mailto:smartrd1@viewedisplay.com)
+-   [**:material-email: 邮件支持**](mailto:support@viewedisplay.com)
     ---
     获取直接的技术支持与商务咨询。
 

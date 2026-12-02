@@ -137,7 +137,7 @@ hide:
     - PCB 重新设计 (RS485/CAN)
     - 高亮度 (1000 nits+)
     - 触摸盖板玻璃定制 (MOQ > 500)
-    - [联系销售团队](mailto:info@chinasunyee.com)
+    - [联系销售团队](mailto:support@chinasunyee.com)
 
 </div>
 

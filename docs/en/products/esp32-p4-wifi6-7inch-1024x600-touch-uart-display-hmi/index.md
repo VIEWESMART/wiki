@@ -208,7 +208,7 @@ There are **11 ready-to-run examples** located in the [`https://github.com/VIEWE
     ---
     Report bugs or request new features. Track development progress.
 
--   [**:material-email: Email Support**](mailto:smartrd1@viewedisplay.com)
+-   [**:material-email: Email Support**](mailto:support@viewedisplay.com)
     ---
     For direct technical support and business inquiries.
 

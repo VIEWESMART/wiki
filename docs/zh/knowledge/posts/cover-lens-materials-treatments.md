@@ -195,4 +195,4 @@ PMMA（聚甲基丙烯酸甲酯）俗称亚克力、丙烯酸玻璃或有机玻�
 
     [**:material-archive-arrow-down: 知识库**](../../knowledge/tags.md){ .md-button .md-button--primary }
     [**:material-magnify: 产品与解决方案**](https://www.chinasunyee.com){ .md-button }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

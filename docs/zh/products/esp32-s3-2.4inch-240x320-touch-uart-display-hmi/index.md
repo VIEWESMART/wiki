@@ -321,4 +321,4 @@ description: UEDX24320024E-WB-A 是一款 2.4 英寸 240x320 的 ESP32-S3 智能
 
     [**:material-archive-arrow-down: 资源中心**](../../support/resource.md){ .md-button .md-button--primary }
     [**:material-magnify: 更多产品**](../esp32/index.md){ .md-button  }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

@@ -287,4 +287,4 @@ description: UEDX46460015-MD50ET 是一款 1.5 英寸 466x466 的 ESP32-S3 触�
 
     [**:material-archive-arrow-down: 资源中心**](../../support/resource.md){ .md-button .md-button--primary }
     [**:material-magnify: 更多产品**](../esp32/index.md){ .md-button  }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

@@ -385,4 +385,4 @@ E 越大材料越不易形变。多层板的"软硬匹配"会影响叠层翘曲�
 
     [**:material-archive-arrow-down: 知识库**](../../knowledge/tags.md){ .md-button .md-button--primary }
     [**:material-archive-arrow-down: 产品与解决方案**](https://www.chinasunyee.com){ .md-button }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

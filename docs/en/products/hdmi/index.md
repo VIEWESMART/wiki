@@ -126,4 +126,4 @@ Search by SKU or Parameter (e.g., "Round", "1024x600") in the top right corner.
 Ready to build your next products?
 
 [Get a Quote](https://viewedisplay.com/contact/){ .md-button .md-button--primary }
-[Send Email](mailto:info@viewedisplay.com){ .md-button }
+[Send Email](mailto:sales@viewedisplay.com){ .md-button }

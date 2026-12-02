@@ -293,4 +293,4 @@ P+G 结构的主要问题是塑料盖板的耐磨性和强度较差；由于成�
 
     [**:material-archive-arrow-down: 知识库**](../../knowledge/tags.md){ .md-button .md-button--primary }
     [**:material-magnify: 产品与解决方案**](https://www.chinasunyee.com){ .md-button }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

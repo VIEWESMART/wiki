@@ -267,4 +267,4 @@ FPC 是柔性印制电路板（Flexible Printed Circuit）的缩写。它一端�
 
     [**:material-archive-arrow-down: 知识库**](../../knowledge/tags.md){ .md-button .md-button--primary }
     [**:material-magnify: 产品与解决方案**](https://www.chinasunyee.com){ .md-button }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

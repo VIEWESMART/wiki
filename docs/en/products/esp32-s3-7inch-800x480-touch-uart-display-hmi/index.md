@@ -239,7 +239,7 @@ Examples are available in the [GitHub Repository](https://github.com/VIEWESMART/
     ---
     Report bugs or request new features. Track development progress.
 
--   [**:material-email: Email Support**](mailto:smartrd1@viewedisplay.com)
+-   [**:material-email: Email Support**](mailto:support@viewedisplay.com)
     ---
     For direct technical support and business inquiries.
 

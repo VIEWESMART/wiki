@@ -131,5 +131,5 @@ We provide not just screens, but integrated **Display + Computing** solutions.
 Ready to build your next AIoT product?
 
 [Get a Quote](https://viewedisplay.com/contact/){ .md-button .md-button--primary }
-[Send Email](mailto:info@viewedisplay.com){ .md-button }
+[Send Email](mailto:sales@viewedisplay.com){ .md-button }
 <!-- [Download SDK](../support/resource.md){ .md-button } -->

@@ -222,7 +222,7 @@ hide:
 
 -   :material-briefcase: **商务合作 (Business Support)** --- 批量报价、ODM/OEM 定制及代理分销。
     <div style="margin-top: 0.5em;">
-        [:material-email: 联系销售](mailto:info@chinasunyee.com) ·
+        [:material-email: 联系销售](mailto:support@chinasunyee.com) ·
         [:material-shape-plus: 定制服务](https://www.chinasunyee.com/)
     </div>
 

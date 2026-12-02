@@ -125,4 +125,4 @@ hide:
 准备好打造你的下一款产品了吗？
 
 [获取报价](https://shop277726935.taobao.com/){ .md-button .md-button--primary }
-[联系销售](mailto:info@chinasunyee.com){ .md-button }
+[联系销售](mailto:support@chinasunyee.com){ .md-button }

@@ -350,4 +350,4 @@ ESP32-P4 是一颗**高性能 + 低功耗 + 多媒体**兼顾的 MCU。HP / LP �
 
     [**:material-archive-arrow-down: 知识库**](../../knowledge/tags.md){ .md-button .md-button--primary }
     [**:material-archive-arrow-down: 产品与解决方案**](https://www.chinasunyee.com){ .md-button }
-    [**:material-email: 联系技术支持**](mailto:info@chinasunyee.com){ .md-button }
+    [**:material-email: 联系技术支持**](mailto:support@chinasunyee.com){ .md-button }

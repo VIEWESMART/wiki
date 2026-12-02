@@ -208,7 +208,7 @@ P4 和 C6 GPIO 的详细功能列表：
     ---
     提交 Bug 或请求新功能。跟踪开发进度。
 
--   [**:material-email: 邮件支持**](mailto:info@chinasunyee.com)
+-   [**:material-email: 邮件支持**](mailto:support@chinasunyee.com)
     ---
     获取直接的技术支持与商务咨询。
 
